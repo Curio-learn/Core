@@ -107,6 +107,40 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
       <p>Select a routine to begin</p>
     </div>
 
+    <div class="section-label">Gym Sessions</div>
+    <div class="routine-grid">
+      <div class="routine-card" onclick="openGym(0)">
+        <div class="rc-icon">🦵</div>
+        <div class="rc-title">Mon</div>
+        <div class="rc-sub">Lower A</div>
+        <div class="rc-badge badge-gym">Session 1</div>
+      </div>
+      <div class="routine-card" onclick="openGym(1)">
+        <div class="rc-icon">🏋️</div>
+        <div class="rc-title">Tue</div>
+        <div class="rc-sub">Pull A + chest</div>
+        <div class="rc-badge badge-gym">Session 2</div>
+      </div>
+      <div class="routine-card" onclick="openGym(2)">
+        <div class="rc-icon">🍑</div>
+        <div class="rc-title">Wed</div>
+        <div class="rc-sub">Lower B</div>
+        <div class="rc-badge badge-gym">Session 3</div>
+      </div>
+      <div class="routine-card" onclick="openGym(3)">
+        <div class="rc-icon">💪</div>
+        <div class="rc-title">Thu</div>
+        <div class="rc-sub">Pull B + chest + arms</div>
+        <div class="rc-badge badge-gym">Session 4</div>
+      </div>
+      <div class="routine-card" onclick="openGym(4)">
+        <div class="rc-icon">🚴</div>
+        <div class="rc-title">Fri</div>
+        <div class="rc-sub">Optional</div>
+        <div class="rc-badge badge-gym">Session 5</div>
+      </div>
+    </div>
+
     <div class="section-label">Core</div>
     <div class="routine-grid">
       <div class="routine-card" onclick="startRoutine(0)">
@@ -120,6 +154,16 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
         <div class="rc-title">Shoulder Safe Core</div>
         <div class="rc-sub">Zero shoulder load</div>
         <div class="rc-badge badge-core">15 ex · 45/15</div>
+      </div>
+    </div>
+
+    <div class="section-label">Rehabilitation</div>
+    <div class="routine-grid">
+      <div class="routine-card" onclick="startRoutine(9)">
+        <div class="rc-icon">💊</div>
+        <div class="rc-title">Shoulder Rehab</div>
+        <div class="rc-sub">Labral tear — bands + bodyweight</div>
+        <div class="rc-badge badge-rehab">15 ex · 45/15</div>
       </div>
     </div>
 
@@ -170,50 +214,6 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
         <div class="rc-title">Full Body</div>
         <div class="rc-sub">Flow sequences, full chain</div>
         <div class="rc-badge badge-mob">15 ex · 45/15</div>
-      </div>
-    </div>
-
-    <div class="section-label">Rehabilitation</div>
-    <div class="routine-grid">
-      <div class="routine-card" onclick="startRoutine(9)">
-        <div class="rc-icon">💊</div>
-        <div class="rc-title">Shoulder Rehab</div>
-        <div class="rc-sub">Labral tear — bands + bodyweight</div>
-        <div class="rc-badge badge-rehab">15 ex · 45/15</div>
-      </div>
-    </div>
-
-    <div class="section-label">Gym Sessions</div>
-    <div class="routine-grid">
-      <div class="routine-card" onclick="openGym(0)">
-        <div class="rc-icon">🦵</div>
-        <div class="rc-title">Mon</div>
-        <div class="rc-sub">Lower A</div>
-        <div class="rc-badge badge-gym">Session 1</div>
-      </div>
-      <div class="routine-card" onclick="openGym(1)">
-        <div class="rc-icon">🏋️</div>
-        <div class="rc-title">Tue</div>
-        <div class="rc-sub">Pull A + chest</div>
-        <div class="rc-badge badge-gym">Session 2</div>
-      </div>
-      <div class="routine-card" onclick="openGym(2)">
-        <div class="rc-icon">🍑</div>
-        <div class="rc-title">Wed</div>
-        <div class="rc-sub">Lower B</div>
-        <div class="rc-badge badge-gym">Session 3</div>
-      </div>
-      <div class="routine-card" onclick="openGym(3)">
-        <div class="rc-icon">💪</div>
-        <div class="rc-title">Thu</div>
-        <div class="rc-sub">Pull B + chest + arms</div>
-        <div class="rc-badge badge-gym">Session 4</div>
-      </div>
-      <div class="routine-card" onclick="openGym(4)">
-        <div class="rc-icon">🚴</div>
-        <div class="rc-title">Fri</div>
-        <div class="rc-sub">Optional</div>
-        <div class="rc-badge badge-gym">Session 5</div>
       </div>
     </div>
   </div>
